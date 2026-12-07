@@ -1,12 +1,15 @@
-## [Non publié]
+## [0.9.5] - 2026-12-06
 
-### Ajouté
+### Added
+- Hourly CAD cost statistics (`hydroqc:<contract>_hourly_cost`) for the Home Assistant Energy dashboard.
+- Pre-peak preheating automation recipe documentation (`docs/preheat_automation_recipe.md`).
 
-### Modifié
+### Changed
+- Rebased fork on upstream `0.9.3` (`Hydro-Quebec-API-Wrapper==4.5.1`, fixing portal login for accounts with a mobile phone number on their profile).
+- Dropped `zip_release` in `hacs.json` so HACS installs directly from the tag source archive.
 
-### Corrigé
-
-### Retiré
+### Fixed
+- Decode JWT ID token payload as base64url (`hydroqc_patches.py`) to avoid login crashes on accented names.
 
 ---
 
